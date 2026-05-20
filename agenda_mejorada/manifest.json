@@ -1,0 +1,18 @@
+{
+  "name": "Pizarra Ejecutiva",
+  "short_name": "Pizarra",
+  "description": "Sistema de gestión de tareas y apuntes profesionales",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EAE8E3",
+  "theme_color": "#2B3A4A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
